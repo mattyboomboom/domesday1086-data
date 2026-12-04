@@ -123,7 +123,7 @@ Codes are Hull's own terms in lower case with hyphens, so you can look them up i
 | Mark | Meaning |
 |---|---|
 | `[= ... =]` | The chapter heading, which names the landholder |
-| `[* ... *]` | A byname added by J.J.N. Palmer to identify the person. The same mark also wraps hundred and lathe headings, such as `[* In WOOTTON Hundred *]` |
+| `[* ... *]` | A byname added by J.J.N. Palmer to identify the person. Hull also uses it to say where the land lies: the hundred or other district (`[* In WOOTTON Hundred *]`, `[* AVELAND Wapentake *]`) or the place (`[* in BUCKLAND *]`) |
 | `<...>` | An estate name added by J.J.N. Palmer to identify the person, where no byname is known |
 | `^[...]^` | Worked out from another part of the text |
 | `[!n! ... !n!]` | From a companion text, not Domesday Book itself: 1 Exon Domesday, 2 Domesday Monachorum, 3 the St Augustine's text, 4 the Inquisitio Comitatus Cantabrigiensis, 5 the Inquisitio Eliensis, 6 the Feudal Book of Bury |
