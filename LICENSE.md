@@ -1,6 +1,6 @@
 # Licences
 
-This dataset is made from the Hull Domesday Project's deposit at the University of Hull. It is shared under the same licences as that deposit, as their ShareAlike terms require.
+This dataset is made from the Hull Domesday Project's deposit at the University of Hull. Hull released it under Creative Commons ShareAlike licences, so the dataset is shared under the same ones. `CHANGES.md` lists what we changed.
 
 ## figures/
 
@@ -8,7 +8,7 @@ The files in `figures/` are adapted from the Hull Domesday Project's statistics,
 
 Legal code: https://creativecommons.org/licenses/by-nc-sa/2.0/uk/legalcode
 
-Our additions in these files (coordinates, the person index and the holder categories) are shared under the same licence.
+Our additions in these files, such as the coordinates, person index and holder categories, are under the same licence.
 
 ## translation/
 
@@ -18,10 +18,4 @@ Legal code: https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode
 
 ## In short
 
-Under both licences you may copy, adapt and republish this data if you:
-
-- credit the Hull Domesday Project as above, and link to the licence
-- do not use it for commercial purposes
-- share anything you make from it under the same licence.
-
-This summary is not the licence. The legal code at the links above is what applies.
+Under both licences you may copy, adapt and republish this data, provided you credit the Hull Domesday Project as above with a link to the licence, don't use it commercially, and share anything you make from it under the same licence. This summary isn't the licence: the legal code at the links above is.
